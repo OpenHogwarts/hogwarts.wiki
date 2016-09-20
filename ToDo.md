@@ -1,5 +1,3 @@
-ToDo tasks
-
 TOP
 =======
 * Split castle model in more parts to apply Occlusion Culling for better performance
