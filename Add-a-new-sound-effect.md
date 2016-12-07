@@ -1,0 +1,2 @@
+1. Place the file in [Resources/Sound](https://github.com/OpenHogwarts/hogwarts/tree/master/Assets/Resources/Sound)
+2. List it's name in [Scripts/UI/SoundManager.cs](https://github.com/OpenHogwarts/hogwarts/blob/master/Assets/Scripts/UI/SoundManager.cs)
