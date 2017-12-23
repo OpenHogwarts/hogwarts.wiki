@@ -7,6 +7,6 @@ TOP
 
 Normal
 ========
-* Get more monster models to set them as NPCs
+* Get more monster & human/student rigged models to set them as NPCs (fbx format)
 * Place NPCs all over the map
 * Fill the library with fan fics books and interesting things about hogwarts
