@@ -14,3 +14,9 @@ Modify existing language
 ===============
 
 1. Edit it's `.json` file: https://github.com/OpenHogwarts/hogwarts/tree/master/Assets/Resources/i18n
+
+Usage
+===============
+
+1. To translate a `UnityEngine.UI.Text` component, simple add `LocalizedText` component too and set the label translation on `Text` component.
+2. For incode translation => `LanguageManager.get("PHRASE_HERE")`
