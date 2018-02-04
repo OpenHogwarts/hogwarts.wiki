@@ -4,6 +4,7 @@ TOP
 * Improve/Fix Bag panel style
 * Improve/Fix Seller panel style
 * Upgrade Photon package
+* Get more Hogwarts castle interiors and other movie scenarios models
 
 Normal
 ========
