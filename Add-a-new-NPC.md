@@ -18,3 +18,5 @@
 - Nameplate (NPC.cs will require it)
 
 (check the existing prefabs for more information)
+
+3. If your NPC is type `Talker` or `Quest`, set it's quest/phrase in [DBSetup.cs](https://github.com/OpenHogwarts/hogwarts/blob/master/Assets/Scripts/Util/DBSetup.cs) ```getTalkerPhrase()``` || ```setAllQuests()```
