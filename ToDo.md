@@ -8,6 +8,6 @@ TOP
 
 Normal
 ========
-* Get more monster & human/student rigged models to set them as NPCs (fbx format)
+* Get more monster & [human/student rigged models](https://github.com/OpenHogwarts/hogwarts/wiki/Import-humanoid-model-from-sketup) to set them as NPCs (fbx format)
 * Place NPCs all over the map
 * Fill the library with fan fics books and interesting things about hogwarts
