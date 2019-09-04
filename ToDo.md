@@ -3,7 +3,6 @@ TOP
 * Split castle model in more parts to apply Occlusion Culling for better performance
 * Improve/Fix Bag panel style
 * Improve/Fix Seller panel style
-* [Upgrade Photon package](https://github.com/OpenHogwarts/hogwarts/issues/12)
 * Get more Hogwarts castle interiors and other movie scenarios models
 
 Normal
@@ -15,3 +14,4 @@ Normal
 * Skills system based on character level
 * More attack types
 * Character customization
+
