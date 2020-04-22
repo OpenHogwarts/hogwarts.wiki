@@ -1,6 +1,7 @@
 TOP
 =======
 * Split castle model in more parts to apply Occlusion Culling for better performance
+* Appply castle interiors from https://github.com/OpenHogwarts/models
 * Improve/Fix Bag panel style
 * Improve/Fix Seller panel style
 * Get more Hogwarts castle interiors and other movie scenarios models
